@@ -34,6 +34,11 @@ const tabs = [
   label: 'Tasas EA / MV',
   descripcion: 'Convierte entre tasas equivalentes: Efectivo Anual (EA), Mes Vencido (MV), Trimestre Vencido (TV) y Semestre Vencido (SV). Calcula el rendimiento real de tu inversión.',
 },
+{
+  id: 'cuotas',
+  label: 'Simulador de cuotas',
+  descripcion: 'Calcula el costo real de una compra a cuotas. Ingresa el precio, la tasa EA del banco y el número de cuotas para ver exactamente cuánto pagas en total.',
+},
 ]
 
 function TabNav({ active, onChange }) {

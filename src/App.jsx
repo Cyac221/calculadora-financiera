@@ -7,6 +7,7 @@ import TIR from './components/modules/TIR'
 import Amortizacion from './components/modules/Amortizacion'
 import TarjetaCredito from './components/modules/TarjetaCredito'
 import Tasas from './components/modules/Tasas'
+import Cuotas from './components/modules/Cuotas'
 
 function App() {
   const [tab, setTab] = useState('interes')
@@ -26,6 +27,7 @@ function App() {
         {tab === 'amort'       && <Amortizacion />}
         {tab === 'tarjeta'     && <TarjetaCredito />}
         {tab === 'tasas' && <Tasas />}
+        {tab === 'cuotas' && <Cuotas />}
       </div>
     </div>
   )
